@@ -1,0 +1,246 @@
+/* ==========================
+   STYLE GENERAL
+========================== */
+
+*{
+    Margin:0;
+    Padding:0;
+    Box-sizing:border-box;
+	
+}
+
+Body{
+    Font-family:Arial, Helvetica, sans-serif;
+    Background:#f5f5f5;
+    Color:#333;
+    Line-height:1.6;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+Header{
+	display:flex;
+	position:fixed;
+	top:0;
+	left:0;
+	width:100%;
+    justify-content:space-between;
+    align-items:center;
+    background:#0B3D91;
+    color:white;
+    padding:20px 10%;
+}
+nav a{
+	color:white;
+	text-decoration:none;
+	display:inline-block;
+	transition:transform 0.3s ease, color 0.3s ease;
+}
+nav a:hover{
+	color:#ffcc00;
+	transform:translateY(-5px);
+}
+nav{
+	display:flex;
+	gap:20px;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+#accueil{
+    Text-align:center;
+    Padding:80px 10%;
+    Background:white;
+}
+
+#accueil img{
+    Width:220px;
+    Height:220px;
+    Border-radius:50%;
+    Object-fit:cover;
+    Margin-bottom:20px;
+}
+
+#accueil h1{
+    Font-size:45px;
+    Margin-bottom:15px;
+}
+
+#accueil p{
+    Margin-bottom:15px;
+}
+
+#accueil a{
+    Display:inline-block;
+    Background:#0B3D91;
+    Color:white;
+    Padding:12px 25px;
+    Text-decoration:none;
+    Border-radius:5px;
+}
+
+#accueil a:hover{
+    Background:#062c68;
+}
+
+/* ==========================
+   SECTIONS
+========================== */
+
+Section{
+    Padding:70px 10%;
+}
+
+Section h2{
+    Text-align:center;
+    Margin-bottom:30px;
+}
+
+/* ==========================
+   COMPETENCES
+========================== */
+
+#competences ul{
+    Display:flex;
+    Flex-wrap:wrap;
+    Justify-content:center;
+    Gap:20px;
+    List-style:none;
+}
+
+#competences li{
+    Background:white;
+    Padding:20px;
+    Border-radius:10px;
+    Width:200px;
+    Text-align:center;
+}
+
+/* ==========================
+   PROJETS
+========================== */
+
+#projets{
+    Display:flex;
+    Flex-direction:column;
+}
+
+#projets article{
+    Background:white;
+    Margin-bottom:25px;
+    Padding:20px;
+    Border-radius:10px;
+}
+
+#projets img{
+    Width:100%;
+    Border-radius:10px;
+    Margin-bottom:15px;
+}
+
+/* ==========================
+   CONTACT
+========================== */
+
+Form{
+    Max-width:600px;
+    Margin:auto;
+}
+
+Label{
+    Display:block;
+    Margin-top:15px;
+}
+
+Input,
+Textarea{
+    Width:100%;
+    Padding:12px;
+    Margin-top:5px;
+}
+
+Textarea{
+    Height:150px;
+}
+
+Button{
+    Margin-top:20px;
+    Background:#0B3D91;
+    Color:white;
+    Border:none;
+    Padding:12px 25px;
+    Cursor:pointer;
+}
+
+Button:hover{
+    Background:#062c68;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+Footer{
+    Background:#0B3D91;
+    Color:white;
+    Text-align:center;
+    Padding:20px;
+}
+
+/* ==========================
+   TABLETTE
+========================== */
+
+@media(max-width:768px){
+
+Header{
+    Flex-direction:column;
+}
+
+Nav ul{
+    Flex-direction:column;
+    Text-align:center;
+}
+
+Nav ul li{
+    Margin:10px 0;
+}
+
+#accueil h1{
+    Font-size:35px;
+}
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:480px){
+
+Header{
+    Padding:20px;
+}
+
+Section{
+    Padding:50px 20px;
+}
+
+#accueil img{
+    Width:150px;
+    Height:150px;
+}
+
+#accueil h1{
+    Font-size:28px;
+}
+
+#competences li{
+    Width:100%;
+}
+
+}

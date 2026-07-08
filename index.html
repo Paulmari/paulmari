@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paul Marie Mala | Portfolio</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!--header-->
+<header>
+<h2>Paul Marie Mala</h2>
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#apropos"> A propos</a>
+<a href="#competences"> Compétences</a>
+<a href="#projets"> Projets </a>
+<a href="#contact"> contact </a>
+</nav>
+</header>
+<!--hero-->
+<section id="accueil">
+<img src="assets/images/photo 1.jpg" alt="photo de Paul Marie Mala">
+<h1>Paul Marie Mala</h1>
+<p>Développeur web|Auteur|Réalisateur|Photographe</p>
+<p>Bienvenue sur mon portfolio. Découvrez mes projets et mes compétences.</p>
+<a href="assets/projets" 
+onclick="demanderMotDePasse()">Voir mes projets</a>
+</section>
+<!--A Propos-->
+<section id="apropos">
+<h2> A propos</h2>
+<p>Je suis passionné par le développement web, la photographie, le montage vidéo et la réalisation audiovisuelle.<br>j'aime creer des projets numériques modernes
+et accessibles.</p>
+</section>
+<!--competences-->
+<section id="competences">
+<h2>Compétences</h2>
+<ul>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>JavaScript</li>
+<li>Photographie</li>
+<li>Montage vidéo</li>
+<li>Réalisation Audiovisuelle</li>
+</ul>
+</section>
+<!--projets-->
+<section id="projets">
+<h2>Mes Projets</h2>
+<article>
+<img src="assets/images/declic.png" alt="projets 1">
+<h3>Portfolio Personnel</h3>
+<p>Création d'un portfolio responsive en HTML, CSS et JavaScript.</p>
+</article>
+<article>
+<img src="assets/images/mevungu logo.png" alt="Projet 2">
+<h3>Mevungu Lab</h3>
+<p>Conception d'un site vitrine pour le laboratoire de création artistique.</p>
+</article>
+</section>
+<!--contact-->
+<section id="contact">
+<h2>Contact</h2>
+<form id="formulaire">
+<label for="nom">Nom</label>
+<input type="text" id="nom">
+<label for="email">Email</label>
+<input type="email" id="email">
+<label for="message">Message</label>
+<textarea id="message" placeholder="Vous avez un projet? Laissez-moi un message!"></textarea>
+<button type="submit">Envoyer</button>
+</form>
+</section>
+<!--footer-->
+<footer>
+<p>©2026 Paul Marie Mala - Tous droits réservés.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
